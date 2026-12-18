@@ -5,40 +5,40 @@
 class Uds < Formula
   desc "CLI for Unicorn Delivery Service"
   homepage "https://github.com/defenseunicorns/uds-cli"
-  version "0.43.0"
+  version "0.44.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.43.0/uds-cli_v0.43.0_Darwin_amd64"
-      sha256 "84c36f190bad88e42396a6260eb2107042b022c956d5b8ce0ca772f3dd3447ca"
+      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.44.0/uds-cli_v0.44.0_Darwin_amd64"
+      sha256 "93657095ec581d12dfcd5c90f9cc607f41efcda73fbfe4c59114b39de590aff9"
 
       define_method(:install) do
-        bin.install "uds-cli_v0.43.0_Darwin_amd64" => "uds"
+        bin.install "uds-cli_v0.44.0_Darwin_amd64" => "uds"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.43.0/uds-cli_v0.43.0_Darwin_arm64"
-      sha256 "a9d85a02067440396c8476d4a971184321a21f82ab51fa49022d58d151099fd7"
+      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.44.0/uds-cli_v0.44.0_Darwin_arm64"
+      sha256 "24e0042b97be63bfa1cb9cb4fbefb829ed7e58e59ddb6578bdb5467eaef288df"
 
       define_method(:install) do
-        bin.install "uds-cli_v0.43.0_Darwin_arm64" => "uds"
+        bin.install "uds-cli_v0.44.0_Darwin_arm64" => "uds"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.43.0/uds-cli_v0.43.0_Linux_amd64"
-      sha256 "085dfb9a46cb9ae354ce3dc3a00b54a9858915420b1805520d327d5f54d17599"
+      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.44.0/uds-cli_v0.44.0_Linux_amd64"
+      sha256 "99ebc17594ff273004a03c954640751b03bc657734d6e0f4d9b715cae0e44f1a"
       define_method(:install) do
-        bin.install "uds-cli_v0.43.0_Linux_amd64" => "uds"
+        bin.install "uds-cli_v0.44.0_Linux_amd64" => "uds"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.43.0/uds-cli_v0.43.0_Linux_arm64"
-      sha256 "c5a2682cdf6d3556d619f023d264811aeb5c72c649505101743abe7eb4994205"
+      url "https://github.com/defenseunicorns/uds-cli/releases/download/v0.44.0/uds-cli_v0.44.0_Linux_arm64"
+      sha256 "0d959a6195087c26163835f8dd7dc33f05e75b4a822ab45722e2cd5ca3309067"
       define_method(:install) do
-        bin.install "uds-cli_v0.43.0_Linux_arm64" => "uds"
+        bin.install "uds-cli_v0.44.0_Linux_arm64" => "uds"
       end
     end
   end
